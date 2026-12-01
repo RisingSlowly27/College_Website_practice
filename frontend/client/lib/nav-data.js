@@ -15,7 +15,6 @@ export const departmentNav = [
   { label: "Home", href: "/" },
   { label: "Academic Programs", href: "/academic-programs" },
   { label: "Faculty Members", href: "/faculty-members" },
-  { label: "Staff Members", href: "/staff-members" },
   { label: "Research Scholars", href: "/research-scholars" },
   { label: "Publication", href: "/publication" },
   { label: "Gallery", href: "/gallery" },

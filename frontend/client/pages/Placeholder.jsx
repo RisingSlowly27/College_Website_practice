@@ -15,7 +15,6 @@ const PAGE_METADATA = {
   "Laboratory": "State-of-the-art computer center, high-speed optical campus network, and specialized VLSI development labs.",
   "Placement": "Centrally managed recruitments coordinating entries for global technology, consulting, and core firms.",
   "Notification": "Official senate circulars, exam schedules, class suspensions, and registration notices.",
-  "Staff Members": "Administrative assistants and laboratory technical personnel supporting department workflows.",
   "Research Scholars": "Active doctoral research registry and specialized research groups driving technology solutions.",
   "Research Areas": "Active doctoral research registry and specialized research groups driving technology solutions.",
   "Gallery": "Visual archives of laboratory workbenches, academic seminars, and cultural festivals on campus.",
@@ -431,34 +430,6 @@ export default function Placeholder({ title }) {
                   </span>
                 </div>
               ))}
-            </div>
-          </div>
-        );
-
-      case "Staff Members":
-        return (
-          <div className="space-y-6 text-xs">
-            <div className="rounded-[32px] bg-white border border-cream-dark/30 p-8 shadow-sm">
-              <h3 className="text-xl font-bold text-brand mb-6">Technical & Lab Support Registry</h3>
-              <div className="grid gap-6 md:grid-cols-2">
-                {[
-                  { name: "Amit Barman", role: "Technical Assistant", email: "amitbarman@cs.iiests.ac.in", phone: "Ext. 576" },
-                  { name: "Subrata Mandal", role: "Senior Laboratory Assistant", email: "subrata@cs.iiests.ac.in", phone: "Ext. 570" },
-                  { name: "Tapasi Debnath", role: "Laboratory Assistant", email: "tapasi@cs.iiests.ac.in", phone: "Ext. 570" },
-                  { name: "Sumit Kumar", role: "Office Assistant", email: "sumit@cs.iiests.ac.in", phone: "Ext. 576" }
-                ].map((staff, idx) => (
-                  <div key={idx} className="p-5 rounded-2xl bg-cream/10 border border-cream-dark/30 shadow-sm flex flex-col justify-between">
-                    <div>
-                      <h4 className="text-base font-bold text-brand">{staff.name}</h4>
-                      <p className="text-[10px] font-bold text-brand-gold uppercase tracking-wide mt-0.5">{staff.role}</p>
-                    </div>
-                    <div className="mt-4 pt-3 border-t border-cream-dark/20 text-black/70 space-y-1">
-                      <p><span className="font-bold text-brand">Email:</span> {staff.email}</p>
-                      <p><span className="font-bold text-brand">Phone:</span> +91 (033) 2668 4561 {staff.phone}</p>
-                    </div>
-                  </div>
-                ))}
-              </div>
             </div>
           </div>
         );
